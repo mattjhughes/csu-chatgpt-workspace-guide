@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-03.1",
-  "publishedAt": "2026-12-03T16:36:31.752151Z",
+  "version": "2026-12-03.2",
+  "publishedAt": "2026-12-03T18:12:07.059339Z",
   "recommendations": {
     "composer-prediction-in-codex": {
       "decision": "enable",
@@ -3571,7 +3571,7 @@
     "general-15": {
       "decision": "",
       "category": "Campus Decision",
-      "rationale": "Leave chat retention as configured unless campus records policy calls for a different period. With indefinite retention, regular and archived chats stay in the account until deleted. The December 1 capture shows this row as informational.",
+      "rationale": "Read-only in Admin Console. This row shows the workspace’s current chat retention policy. If it shows Infinite, regular chats do not expire automatically.",
       "source": "CSU review · No CSU recommendation",
       "guidance": {
         "id": "general-15",
@@ -3582,7 +3582,7 @@
         "category": "Campus Decision",
         "security": "Not assigned",
         "effort": "Not assigned",
-        "rationale": "Leave chat retention as configured unless campus records policy calls for a different period. With indefinite retention, regular and archived chats stay in the account until deleted. The December 1 capture shows this row as informational.",
+        "rationale": "Read-only in Admin Console. This row shows the workspace’s current chat retention policy. If it shows Infinite, regular chats do not expire automatically.",
         "audience": "",
         "status": "No CSU recommendation",
         "attention": "New",
@@ -7835,7 +7835,7 @@
     "Chat retention policy": {
       "decision": "",
       "category": "Campus Decision",
-      "rationale": "Leave chat retention as configured unless campus records policy calls for a different period. With indefinite retention, regular and archived chats stay in the account until deleted. The December 1 capture shows this row as informational.",
+      "rationale": "Read-only in Admin Console. This row shows the workspace’s current chat retention policy. If it shows Infinite, regular chats do not expire automatically.",
       "source": "CSU review · No CSU recommendation",
       "guidance": {
         "id": "general-15",
@@ -7846,7 +7846,7 @@
         "category": "Campus Decision",
         "security": "Not assigned",
         "effort": "Not assigned",
-        "rationale": "Leave chat retention as configured unless campus records policy calls for a different period. With indefinite retention, regular and archived chats stay in the account until deleted. The December 1 capture shows this row as informational.",
+        "rationale": "Read-only in Admin Console. This row shows the workspace’s current chat retention policy. If it shows Infinite, regular chats do not expire automatically.",
         "audience": "",
         "status": "No CSU recommendation",
         "attention": "New",
