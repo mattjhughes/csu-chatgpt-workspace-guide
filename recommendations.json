@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-03.2",
-  "publishedAt": "2026-12-03T18:12:07.059339Z",
+  "version": "2026-12-03.3",
+  "publishedAt": "2026-12-03T18:14:27.694859Z",
   "recommendations": {
     "composer-prediction-in-codex": {
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Allow Codex to suggest the next prompt.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "composer-prediction-in-codex",
         "label": "Composer Prediction in Codex",
@@ -19,7 +19,7 @@
         "effort": "Not assigned",
         "rationale": "Allow Codex to suggest the next prompt.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -52,7 +52,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Support current information, source discovery, and web-grounded answers.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-web-search",
         "label": "Search the web",
@@ -64,8 +64,7 @@
         "effort": "Low",
         "rationale": "Support current information, source discovery, and web-grounded answers.",
         "audience": "",
-        "status": "Reviewed",
-        "scoreNote": "Historical numerical security score; the scoring scale has not been finalized.",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -96,7 +95,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Support source-based synthesis and longer-form research workflows.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-deep-research",
         "label": "Run deep research",
@@ -108,8 +107,7 @@
         "effort": "Low",
         "rationale": "Support source-based synthesis and longer-form research workflows.",
         "audience": "",
-        "status": "Reviewed",
-        "scoreNote": "Historical numerical security score; the scoring scale has not been finalized.",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -140,7 +138,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Organize ongoing work, files, instructions, and shared context.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-project-crud",
         "label": "Create and manage projects",
@@ -152,8 +150,7 @@
         "effort": "Low",
         "rationale": "Organize ongoing work, files, instructions, and shared context.",
         "audience": "",
-        "status": "Reviewed",
-        "scoreNote": "Historical numerical security score; the scoring scale has not been finalized.",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -180,7 +177,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Support deliberate collaboration across academic and administrative teams.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-project-share",
         "label": "Share projects",
@@ -192,8 +189,7 @@
         "effort": "Low",
         "rationale": "Support deliberate collaboration across academic and administrative teams.",
         "audience": "",
-        "status": "Reviewed",
-        "scoreNote": "Historical numerical security score; the scoring scale has not been finalized.",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -220,7 +216,7 @@
       "decision": "enable",
       "category": "Recommended",
       "rationale": "Enable broad sharing while reminding owners that forwarded links can expand access within the CSU workspace.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-project-workspace",
         "label": "Share projects via workspace links",
@@ -232,8 +228,7 @@
         "effort": "Low",
         "rationale": "Enable broad sharing while reminding owners that forwarded links can expand access within the CSU workspace.",
         "audience": "",
-        "status": "Reviewed",
-        "scoreNote": "Historical numerical security score; the scoring scale has not been finalized.",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -260,7 +255,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Allow members to use approved agents for repeatable workflows.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-workspace-agents-enable",
         "label": "Browse and run workspace agents",
@@ -272,12 +267,12 @@
         "effort": "Medium",
         "rationale": "Allow members to use approved agents for repeatable workflows.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Scoring still open",
-            "text": "Historical effort: Medium / 3. Security score 2 was proposed, not finalized. Categories for agent permissions still need a decision.",
+            "title": "Review what agents can do",
+            "text": "Review the files, skills, connected apps, and scheduled actions available to agents before granting access.",
             "tone": "info"
           }
         ],
@@ -305,7 +300,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Allow teams and instructors to create agents with governed capabilities.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-workspace-agents-build",
         "label": "Build workspace agents",
@@ -317,7 +312,7 @@
         "effort": "Low",
         "rationale": "Allow teams and instructors to create agents with governed capabilities.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -348,7 +343,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Support teaching, collaboration, and repeatable workflows.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-workspace-agents-share",
         "label": "Share workspace agents",
@@ -360,7 +355,7 @@
         "effort": "Low",
         "rationale": "Support teaching, collaboration, and repeatable workflows.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -387,7 +382,7 @@
       "decision": "limited",
       "category": "Recommended",
       "rationale": "Limit publication while ownership, review, support, and retirement practices are established.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-workspace-agents-publish",
         "label": "Publish workspace agents",
@@ -399,7 +394,7 @@
         "effort": "Medium",
         "rationale": "Limit publication while ownership, review, support, and retirement practices are established.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -426,7 +421,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Limit to administrators who can manage connection ownership, credentials, offboarding, and support.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-workspace-agents-personal-connections",
         "label": "Share workspace agents with agent-owned connections",
@@ -438,12 +433,12 @@
         "effort": "High",
         "rationale": "Limit to administrators who can manage connection ownership, credentials, offboarding, and support.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
             "title": "Shared credentials and ownership",
-            "text": "Restrict to approved people who can manage connection scope, credentials, ownership, offboarding, and ongoing support. Historical security score: 4; effort: High / 4.",
+            "text": "Assign an owner for each approved connection. Limit its access to the data and actions it needs, and plan how to revoke access or transfer ownership.",
             "tone": "warning"
           }
         ],
@@ -471,7 +466,7 @@
       "decision": "limited",
       "category": "",
       "rationale": "Limit publication to designated administrators with ownership and review practices.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-gpt-workspace",
         "label": "Publish GPTs to workspace",
@@ -483,7 +478,7 @@
         "effort": "Not assigned",
         "rationale": "Limit publication to designated administrators with ownership and review practices.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -513,7 +508,7 @@
       "decision": "disable",
       "category": "",
       "rationale": "Prevent exposure of institutional workflows, prompts, files, or branding.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-gpt-external",
         "label": "Publish GPTs externally",
@@ -525,7 +520,7 @@
         "effort": "Not assigned",
         "rationale": "Prevent exposure of institutional workflows, prompts, files, or branding.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -555,7 +550,7 @@
       "decision": "disable",
       "category": "",
       "rationale": "Avoid unreviewed data-handling, quality, and provenance risks.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-gpt-all-third-party",
         "label": "Allow all third party GPTs",
@@ -567,7 +562,7 @@
         "effort": "Not assigned",
         "rationale": "Avoid unreviewed data-handling, quality, and provenance risks.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -593,7 +588,7 @@
       "decision": "enable",
       "category": "",
       "rationale": "Provide a governed path for approved third-party GPTs.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-gpt-approved-third-party",
         "label": "Allow owner-approved GPTs only",
@@ -605,7 +600,7 @@
         "effort": "Not assigned",
         "rationale": "Provide a governed path for approved third-party GPTs.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -631,7 +626,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Support visual creation for teaching, communications, research, and accessibility.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-create-images",
         "label": "Use image generation models",
@@ -643,7 +638,7 @@
         "effort": "Not assigned",
         "rationale": "Support visual creation for teaching, communications, research, and accessibility.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -659,7 +654,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Recommend enabling automatic reference to Space files where the campus chooses to offer it.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-library",
         "label": "Reference Space files automatically",
@@ -671,7 +666,7 @@
         "effort": "Not assigned",
         "rationale": "Recommend enabling automatic reference to Space files where the campus chooses to offer it.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -687,7 +682,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Support meeting and lecture notes with appropriate notice, consent, and records guidance.",
-      "source": "CSU review · Needs review",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-record",
         "label": "Use ChatGPT Record",
@@ -699,9 +694,7 @@
         "effort": "Low",
         "rationale": "Support meeting and lecture notes with appropriate notice, consent, and records guidance.",
         "audience": "",
-        "status": "Needs review",
-        "reviewFlag": "Review requested",
-        "reviewNote": "Check whether this permission still appears in the current Admin Console before revising the recommendation.",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -723,7 +716,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Support continuity when members understand and control which prior records may be referenced.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-record-knowledge",
         "label": "Reference past notes and transcripts",
@@ -735,7 +728,7 @@
         "effort": "Low",
         "rationale": "Support continuity when members understand and control which prior records may be referenced.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -757,7 +750,7 @@
       "decision": "enable",
       "category": "",
       "rationale": "Enable code execution for teaching, analysis, and prototyping. Keep Canvas internet access disabled.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-canvas-execution",
         "label": "Run code in Canvas and code blocks",
@@ -769,7 +762,7 @@
         "effort": "Not assigned",
         "rationale": "Enable code execution for teaching, analysis, and prototyping. Keep Canvas internet access disabled.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -789,7 +782,7 @@
       "decision": "disable",
       "category": "",
       "rationale": "Disable internet access for Canvas and code blocks so code cannot fetch packages, data, or other resources from the internet.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-canvas-network",
         "label": "Allow internet access in Canvas and code blocks",
@@ -801,7 +794,7 @@
         "effort": "Not assigned",
         "rationale": "Disable internet access for Canvas and code blocks so code cannot fetch packages, data, or other resources from the internet.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "Updated",
         "attentionNote": "Changed from Enabled to Disabled. Keep Canvas code execution available while blocking internet requests from it.",
         "page": "permissions",
@@ -823,7 +816,7 @@
       "decision": "limited",
       "category": "Baseline",
       "rationale": "Enable for faculty and students so students can share chats that show how they interacted with AI for assignments.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-sharing",
         "label": "Share chats and scheduled tasks in the workspace",
@@ -835,12 +828,12 @@
         "effort": "Not assigned",
         "rationale": "Enable for faculty and students so students can share chats that show how they interacted with AI for assignments.",
         "audience": "Faculty and students",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Access is restricted by audience",
-            "text": "Enable for faculty and students. Explain appropriate sharing of assignment-related AI interactions. The historical rationale focused on chat sharing; scheduled-task behavior needs final validation.",
+            "title": "Sharing for coursework",
+            "text": "Enable sharing for faculty and students. Explain how students can share assignment-related AI work and which course material they may include.",
             "tone": "info"
           }
         ],
@@ -861,7 +854,7 @@
       "decision": "enable",
       "category": "Recommended",
       "rationale": "Support instruction, communications, presentations, and reporting.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-powerpoint",
         "label": "Use ChatGPT for PowerPoint",
@@ -873,7 +866,7 @@
         "effort": "Not assigned",
         "rationale": "Support instruction, communications, presentations, and reporting.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -889,7 +882,7 @@
       "decision": "enable",
       "category": "Recommended",
       "rationale": "Support analysis, reporting, budgeting, and research-data workflows.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-excel",
         "label": "Use ChatGPT for Excel and Sheets",
@@ -901,7 +894,7 @@
         "effort": "Not assigned",
         "rationale": "Support analysis, reporting, budgeting, and research-data workflows.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -917,7 +910,7 @@
       "decision": "enable",
       "category": "Recommended",
       "rationale": "Make the Word integration available for campus writing and document workflows.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-word",
         "label": "Use ChatGPT for Word",
@@ -929,7 +922,7 @@
         "effort": "Not assigned",
         "rationale": "Make the Word integration available for campus writing and document workflows.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -947,7 +940,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Make Work available as a core ChatGPT Edu capability.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-work-parent",
         "label": "Use Work",
@@ -959,7 +952,7 @@
         "effort": "Not assigned",
         "rationale": "Make Work available as a core ChatGPT Edu capability.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -983,7 +976,7 @@
       "decision": "limited",
       "category": "Recommended",
       "rationale": "Expand access while validating campus requirements.toml and endpoint controls.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-work-local",
         "label": "Locally on the ChatGPT desktop app",
@@ -995,7 +988,7 @@
         "effort": "High",
         "rationale": "Expand access while validating campus requirements.toml and endpoint controls.",
         "audience": "Approved rollout group",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -1021,7 +1014,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Provide long-running work without requiring local agent installation.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-work-cloud",
         "label": "In the cloud on ChatGPT web, mobile, and desktop",
@@ -1033,7 +1026,7 @@
         "effort": "Not assigned",
         "rationale": "Provide long-running work without requiring local agent installation.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -1053,7 +1046,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Start with a limited group while the campus evaluates triggers, support requirements, and governance.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-work-scheduled-tasks",
         "label": "Allow event-triggered scheduled tasks",
@@ -1065,7 +1058,7 @@
         "effort": "Medium",
         "rationale": "Start with a limited group while the campus evaluates triggers, support requirements, and governance.",
         "audience": "Approved rollout group",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -1095,7 +1088,7 @@
       "decision": "limited",
       "category": "",
       "rationale": "Local computer access is useful but requires careful review of local resources, endpoint permissions, and security controls.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-work-thread-sync",
         "label": "Allow local computer access",
@@ -1107,7 +1100,7 @@
         "effort": "High",
         "rationale": "Local computer access is useful but requires careful review of local resources, endpoint permissions, and security controls.",
         "audience": "Approved users and workflows",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -1129,7 +1122,7 @@
       "decision": "limited",
       "category": "Recommended",
       "rationale": "Expand access using the policy, validation, and endpoint controls described in the local-endpoint section.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-local",
         "label": "Use Codex locally on the ChatGPT desktop app",
@@ -1141,7 +1134,7 @@
         "effort": "Not assigned",
         "rationale": "Expand access using the policy, validation, and endpoint controls described in the local-endpoint section.",
         "audience": "All students; approved faculty/staff rollout",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -1167,7 +1160,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Keep disabled until campus privacy, retention, support, and user-control requirements are defined.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-computer-history",
         "label": "Enable Computer History",
@@ -1179,12 +1172,12 @@
         "effort": "Not assigned",
         "rationale": "Keep disabled until campus privacy, retention, support, and user-control requirements are defined.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Privacy assessment pending",
-            "text": "Keep disabled while the campus evaluates privacy, retention, and security implications. No concern score has been assigned.",
+            "title": "Review privacy before enabling",
+            "text": "Keep Computer History disabled while the campus reviews what activity can be captured, how it is retained, and what controls members have.",
             "tone": "warning"
           }
         ],
@@ -1205,7 +1198,7 @@
       "decision": "limited",
       "category": "Baseline",
       "rationale": "Limit to approved users who need to initiate or monitor desktop work from another device.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-remote-control",
         "label": "Discover and control devices remotely",
@@ -1217,12 +1210,12 @@
         "effort": "Not assigned",
         "rationale": "Limit to approved users who need to initiate or monitor desktop work from another device.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Review remote access",
-            "text": "Useful for approved workflows, but remote control requires security review. The concern level has not been assigned.",
+            "title": "Limit remote access",
+            "text": "Limit remote control to approved workflows and devices. Verify which devices can pair and how the campus can remove access.",
             "tone": "warning"
           }
         ],
@@ -1243,7 +1236,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Keep disabled unless the campus approves the powerful computer-interaction capability and its security controls.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-windows-computer-use",
         "label": "Use Windows computer-use",
@@ -1255,7 +1248,7 @@
         "effort": "Medium",
         "rationale": "Keep disabled unless the campus approves the powerful computer-interaction capability and its security controls.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "effortNote": "Medium effort reflects testing which apps and signed-in sessions Codex can access under existing Windows controls before enabling it.",
         "page": "permissions",
         "callouts": [],
@@ -1276,7 +1269,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Do not enable device-code sign-in by default. The campus may approve it for a defined workflow.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-device-code",
         "label": "Enable device code sign-in for Codex, Excel, PowerPoint, and Word",
@@ -1288,7 +1281,7 @@
         "effort": "Not assigned",
         "rationale": "Do not enable device-code sign-in by default. The campus may approve it for a defined workflow.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -1308,7 +1301,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Offer cloud Codex as an alternative to desktop Codex, with student access and a controlled faculty/staff rollout.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-cloud",
         "label": "Use Codex in the cloud",
@@ -1320,13 +1313,13 @@
         "effort": "Medium",
         "rationale": "Offer cloud Codex as an alternative to desktop Codex, with student access and a controlled faculty/staff rollout.",
         "audience": "All students; approved faculty/staff rollout",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "effortNote": "Set up the cloud environment, approve repository access and any network access needed to install dependencies, and test with a regular member account. Review Sites publishing permissions separately if the campus plans to use Sites.",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Cloud alternative to desktop",
-            "text": "Highlight the improved cloud experience. It avoids direct local-device access, while repository permissions, credentials, and connected resources still require review.",
+            "title": "Review cloud environment access",
+            "text": "Review which repositories, credentials, and external services approved Codex Cloud environments can reach.",
             "tone": "info"
           },
           {
@@ -1335,8 +1328,8 @@
             "tone": "info"
           },
           {
-            "title": "2. Build from the CSU baseline template",
-            "text": "Open the template above and put its files in an approved campus repository. In ChatGPT, go to Settings → Codex Cloud → Environments → Create environment. Select the repository and run bash ./setup.sh in the setup chat. Keep the command in Install script.",
+            "title": "2. Set up an environment",
+            "text": "Use a campus-approved repository. The CSU baseline template is an optional starting point. Follow the setup guide to create the environment and review its install script.",
             "tone": "info"
           },
           {
@@ -1377,7 +1370,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Leave disabled unless the campus is prepared to handle the additional setup and administrative support.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-manage-workspace-environments",
         "label": "Manage workspace environments",
@@ -1389,10 +1382,10 @@
         "effort": "Not assigned",
         "rationale": "Leave disabled unless the campus is prepared to handle the additional setup and administrative support.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
-        "effortNote": "Additional administrative effort; level not assigned.",
+        "effortNote": "Assign a maintainer to review shared environment settings, test access with a regular member account, and keep the environment current.",
         "page": "permissions",
         "callouts": [
           {
@@ -1432,7 +1425,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Offer security features to approved Codex users where the campus can support setup and administration.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-security",
         "label": "Use Codex Security",
@@ -1444,12 +1437,12 @@
         "effort": "Not assigned",
         "rationale": "Offer security features to approved Codex users where the campus can support setup and administration.",
         "audience": "Approved Codex users",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Confirm the control description",
-            "text": "The description read during review may refer to another Codex control. Verify the label-to-description mapping before publication.",
+            "title": "Scope repository access",
+            "text": "Connect only approved repositories. Decide who can view findings and who will triage them before rollout.",
             "tone": "warning"
           }
         ],
@@ -1470,7 +1463,7 @@
       "decision": "limited",
       "category": "Baseline",
       "rationale": "Limit workspace-level Codex configuration to designated technical administrators.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-admin",
         "label": "Administer Codex",
@@ -1482,7 +1475,7 @@
         "effort": "Not assigned",
         "rationale": "Limit workspace-level Codex configuration to designated technical administrators.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -1502,7 +1495,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Highlight the value of security review while using a limited campus rollout.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-admin-security",
         "label": "Administer Codex Security",
@@ -1514,12 +1507,12 @@
         "effort": "Not assigned",
         "rationale": "Highlight the value of security review while using a limited campus rollout.",
         "audience": "Approved rollout group",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Use and administration are different permissions",
-            "text": "The requested audience is people with Codex access. Verify the administrative scope before granting this broadly; using security features may not require administering them.",
+            "title": "Limit security administration",
+            "text": "Assign administration to designated security maintainers. Test what an administrator and a findings reviewer can each access.",
             "tone": "warning"
           }
         ],
@@ -1540,7 +1533,7 @@
       "decision": "enable",
       "category": "",
       "rationale": "Support research and approved website interaction in the hosted environment.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-work-browser",
         "label": "Use a browser",
@@ -1552,7 +1545,7 @@
         "effort": "Not assigned",
         "rationale": "Support research and approved website interaction in the hosted environment.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -1582,7 +1575,7 @@
       "decision": "enable",
       "category": "",
       "rationale": "Provide outbound access for packages, APIs, and approved external resources.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-work-network",
         "label": "Allow network access",
@@ -1594,7 +1587,7 @@
         "effort": "Not assigned",
         "rationale": "Provide outbound access for packages, APIs, and approved external resources.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -1620,7 +1613,7 @@
       "decision": "limited",
       "category": "",
       "rationale": "Use a limited rollout for agents interacting with desktops and apps on a cloud computer.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-cloud-computer",
         "label": "Allow computer use",
@@ -1632,7 +1625,7 @@
         "effort": "Not assigned",
         "rationale": "Use a limited rollout for agents interacting with desktops and apps on a cloud computer.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -1660,7 +1653,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Keep dots disabled for general use; permit an approved testing group while the campus evaluates access, security controls, and support.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-orbit",
         "label": "Use dots",
@@ -1672,7 +1665,7 @@
         "effort": "High",
         "rationale": "Keep dots disabled for general use; permit an approved testing group while the campus evaluates access, security controls, and support.",
         "audience": "Approved testing group only",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -1700,7 +1693,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Limit messaging integrations to the same approved group testing dots.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-orbitSlackTeams",
         "label": "Add dots to Slack and Microsoft Teams",
@@ -1712,7 +1705,7 @@
         "effort": "Medium",
         "rationale": "Limit messaging integrations to the same approved group testing dots.",
         "audience": "Approved dots testing group",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -1734,7 +1727,7 @@
       "decision": "disable",
       "category": "",
       "rationale": "Keep local computer access off for dots. Local-resource access requires substantial campus security review.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-orbitLocalComputer",
         "label": "Allow local computer access",
@@ -1746,7 +1739,7 @@
         "effort": "High",
         "rationale": "Keep local computer access off for dots. Local-resource access requires substantial campus security review.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -1768,7 +1761,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Use custom rules to constrain the access and actions available to dots.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-orbitRules",
         "label": "Use custom rules for dots",
@@ -1780,7 +1773,7 @@
         "effort": "High",
         "rationale": "Use custom rules to constrain the access and actions available to dots.",
         "audience": "Approved dots testing group",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -1808,7 +1801,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Allow approved integrations under governed productivity and information-access practices.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-plugins",
         "label": "Use plugins",
@@ -1820,7 +1813,7 @@
         "effort": "Not assigned",
         "rationale": "Allow approved integrations under governed productivity and information-access practices.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -1846,7 +1839,7 @@
       "decision": "enable",
       "category": "",
       "rationale": "Allow members to upload useful plugins, with guidance for reviewing externally sourced components.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-upload-plugins",
         "label": "Upload plugins",
@@ -1858,14 +1851,14 @@
         "effort": "Not assigned",
         "rationale": "Allow members to upload useful plugins, with guidance for reviewing externally sourced components.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Review before upload",
-            "text": "Security concern and some implementation effort were noted; levels have not been assigned.",
+            "title": "Review plugins before upload",
+            "text": "Verify the package source, review the included files and instructions, and test the plugin with approved data before sharing it.",
             "tone": "warning"
           }
         ],
@@ -1886,7 +1879,7 @@
       "decision": "limited",
       "category": "",
       "rationale": "Use a more restricted group because custom MCP servers introduce external connections.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-upload-plugins-with-custom-mcp-servers",
         "label": "Upload plugins with custom MCP servers",
@@ -1898,7 +1891,7 @@
         "effort": "Not assigned",
         "rationale": "Use a more restricted group because custom MCP servers introduce external connections.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -1920,7 +1913,7 @@
       "decision": "enable",
       "category": "",
       "rationale": "Enable sharing of plugins to support campus collaboration.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-share-plugins",
         "label": "Share plugins",
@@ -1932,7 +1925,7 @@
         "effort": "Not assigned",
         "rationale": "Enable sharing of plugins to support campus collaboration.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -1954,7 +1947,7 @@
       "decision": "limited",
       "category": "",
       "rationale": "Allow designated campus publishers to make reviewed plugins available to the workspace.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-publish-plugins",
         "label": "Publish plugins to workspace",
@@ -1966,7 +1959,7 @@
         "effort": "High",
         "rationale": "Allow designated campus publishers to make reviewed plugins available to the workspace.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "effortNote": "High effort reflects the review before workspace-wide publication: confirm who can use the plugin, check what its connected apps can read or change, and assign someone to maintain it.",
@@ -1989,7 +1982,7 @@
       "decision": "limited",
       "category": "",
       "rationale": "Allow designated campus builders to create plugins with MCP connections.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-mcp",
         "label": "Create plugins with MCPs",
@@ -2001,7 +1994,7 @@
         "effort": "Not assigned",
         "rationale": "Allow designated campus builders to create plugins with MCP connections.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -2021,7 +2014,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Allow members to use approved reusable workflows.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-skills",
         "label": "Use skills",
@@ -2033,7 +2026,7 @@
         "effort": "Low",
         "rationale": "Allow members to use approved reusable workflows.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -2053,7 +2046,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Allow uploads with published guidance for files, code, ownership, and review practices.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-skills-upload",
         "label": "Upload skills",
@@ -2065,7 +2058,7 @@
         "effort": "Not assigned",
         "rationale": "Allow uploads with published guidance for files, code, ownership, and review practices.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -2096,7 +2089,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Support peer and team collaboration without making every skill an official resource.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-skills-share",
         "label": "Share skills",
@@ -2108,7 +2101,7 @@
         "effort": "Not assigned",
         "rationale": "Support peer and team collaboration without making every skill an official resource.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -2139,7 +2132,7 @@
       "decision": "limited",
       "category": "Baseline",
       "rationale": "Require ownership, quality, review, and support expectations.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-skills-share-workspace",
         "label": "Publish skills to workspace",
@@ -2151,7 +2144,7 @@
         "effort": "Not assigned",
         "rationale": "Require ownership, quality, review, and support expectations.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -2182,7 +2175,7 @@
       "decision": "limited",
       "category": "Baseline",
       "rationale": "Allow designated administrators to install approved workspace skills for other members.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-skills-access-share",
         "label": "Install skills for others",
@@ -2194,7 +2187,7 @@
         "effort": "Not assigned",
         "rationale": "Allow designated administrators to install approved workspace skills for other members.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -2225,7 +2218,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Support internal apps, instructional resources, prototypes, and reviewable hosted outputs; campuses remain responsible for workspace website content.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-sites",
         "label": "Use Sites",
@@ -2237,7 +2230,7 @@
         "effort": "Not assigned",
         "rationale": "Support internal apps, instructional resources, prototypes, and reviewable hosted outputs; campuses remain responsible for workspace website content.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -2268,7 +2261,7 @@
       "decision": "limited",
       "category": "Baseline",
       "rationale": "Require ownership, accessibility, privacy, records, security, branding, and content review.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-publish-sites",
         "label": "Publish sites to the public internet",
@@ -2280,7 +2273,7 @@
         "effort": "Not assigned",
         "rationale": "Require ownership, accessibility, privacy, records, security, branding, and content review.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -2311,7 +2304,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Recommend allowing external visitors where the campus chooses to offer this capability.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-sites-external-visitors",
         "label": "Invite external visitors to sites",
@@ -2323,7 +2316,7 @@
         "effort": "Not assigned",
         "rationale": "Recommend allowing external visitors where the campus chooses to offer this capability.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -2356,7 +2349,7 @@
       "decision": "limited",
       "category": "",
       "rationale": "A valuable capability for approved users; restrict access and review the private resources made reachable.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-sitesAttachTunnels",
         "label": "Attach private tunnels to Sites",
@@ -2368,14 +2361,14 @@
         "effort": "Not assigned",
         "rationale": "A valuable capability for approved users; restrict access and review the private resources made reachable.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Worth calling out",
-            "text": "Document approved use cases, ownership, and the scope of private access before a campus rollout.",
+            "title": "Scope private network access",
+            "text": "Document approved uses and owners. Limit the tunnel to the services the Site needs and verify what visitors can see or do through it.",
             "tone": "info"
           }
         ],
@@ -2407,7 +2400,7 @@
       "decision": "enable",
       "category": "Recommended",
       "rationale": "Support team collaboration and sharing with guidance similar to other campus document-sharing tools.",
-      "source": "CSU review · Proposed scores",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-teamCreate",
         "label": "Create teams",
@@ -2419,21 +2412,15 @@
         "effort": "Low",
         "rationale": "Support team collaboration and sharing with guidance similar to other campus document-sharing tools.",
         "audience": "",
-        "status": "Proposed scores",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
-        "reviewNote": "Enabled and Recommended were approved. Low concern / Low effort were proposed in discussion but not explicitly confirmed.",
         "page": "permissions",
         "callouts": [
           {
             "title": "Review the sharing audience",
             "text": "Team membership is separate from SCIM groups. Members can invite coworkers; same-workspace join links do not require owner approval. New members inherit access to content shared with the team.",
             "tone": "info"
-          },
-          {
-            "title": "Existing task results remain visible",
-            "text": "Removing task-creation permission does not remove access to results of tasks already in a team. Members can see earlier runs and generated files.",
-            "tone": "warning"
           }
         ],
         "sources": [
@@ -2464,7 +2451,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Limit creation and editing to designated team members. Approve only the app connections and permissions each task needs.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-teamAutomations",
         "label": "Create and update team tasks",
@@ -2476,10 +2463,9 @@
         "effort": "High",
         "rationale": "Limit creation and editing to designated team members. Approve only the app connections and permissions each task needs.",
         "audience": "Designated team members",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
-        "reviewNote": "Limited Access for designated team members. High security concern and High implementation effort.",
         "effortNote": "ChatGPT creates the team’s service account automatically. For tasks that use campus apps, the campus needs to authorize a dedicated or existing approved account for each required connection, limit what it can read or change, and test those permissions before rollout.",
         "page": "permissions",
         "callouts": [
@@ -2489,8 +2475,8 @@
             "tone": "warning"
           },
           {
-            "title": "Higher concern for powerful connections",
-            "text": "Security concern and effort can be High when tasks use sensitive data, write access, or complex integrations. Begin with narrowly scoped, read-only reporting.",
+            "title": "Start with narrowly scoped connections",
+            "text": "Start with read-only reporting where practical. Review each connection before allowing tasks to handle sensitive data or make changes.",
             "tone": "info"
           },
           {
@@ -2531,7 +2517,7 @@
       "decision": "enable",
       "category": "",
       "rationale": "Support conversational interaction and accessibility across common campus use cases.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-voice",
         "label": "Use Voice",
@@ -2543,7 +2529,7 @@
         "effort": "Not assigned",
         "rationale": "Support conversational interaction and accessibility across common campus use cases.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -2570,7 +2556,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Recommend leaving the password manager disabled; a campus can decide whether to permit it.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-password-manager",
         "label": "Use password manager",
@@ -2582,7 +2568,7 @@
         "effort": "Not assigned",
         "rationale": "Recommend leaving the password manager disabled; a campus can decide whether to permit it.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -2611,7 +2597,7 @@
       "decision": "enable",
       "category": "Recommended",
       "rationale": "Support continuity in approved shared and collaborative workflows.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-memory",
         "label": "Use shared memory",
@@ -2623,7 +2609,7 @@
         "effort": "Not assigned",
         "rationale": "Support continuity in approved shared and collaborative workflows.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -2650,7 +2636,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Enable continuity across conversations and approved workflows.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-improved-memory",
         "label": "Use improved memory",
@@ -2662,7 +2648,7 @@
         "effort": "Not assigned",
         "rationale": "Enable continuity across conversations and approved workflows.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -2689,7 +2675,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Limit programmatic credentials to approved technical users with a defined integration or automation need.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-access-tokens",
         "label": "Create personal access tokens",
@@ -2701,7 +2687,7 @@
         "effort": "Not assigned",
         "rationale": "Limit programmatic credentials to approved technical users with a defined integration or automation need.",
         "audience": "Approved users with a defined need",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -2734,7 +2720,7 @@
       "decision": "enable",
       "category": "Recommended",
       "rationale": "Support collaboration and discovery of people and groups within the CSU workspace.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-member-visibility",
         "label": "View workspace members and groups",
@@ -2746,7 +2732,7 @@
         "effort": "Not assigned",
         "rationale": "Support collaboration and discovery of people and groups within the CSU workspace.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -2773,7 +2759,7 @@
       "decision": "limited",
       "category": "Baseline",
       "rationale": "Every student should be able to export their own data. This recommendation does not grant faculty or staff export access.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-data-export",
         "label": "Allow members to export their own data",
@@ -2785,7 +2771,7 @@
         "effort": "Not assigned",
         "rationale": "Every student should be able to export their own data. This recommendation does not grant faculty or staff export access.",
         "audience": "Students only",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -2822,7 +2808,7 @@
       "decision": "enable",
       "category": "Recommended",
       "rationale": "Enable collaboration through shared Spaces, files, pages, and folders.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-library-sharing",
         "label": "Share Space files, pages, folders, and spaces",
@@ -2834,7 +2820,7 @@
         "effort": "Not assigned",
         "rationale": "Enable collaboration through shared Spaces, files, pages, and folders.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -2863,7 +2849,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Enable workspace-wide Space links to support convenient sharing across the workspace. Each campus decides whether this sharing audience fits its information-sharing policies.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-library-workspace-link-sharing",
         "label": "Allow workspace-wide Space links",
@@ -2875,7 +2861,7 @@
         "effort": "Low",
         "rationale": "Enable workspace-wide Space links to support convenient sharing across the workspace. Each campus decides whether this sharing audience fits its information-sharing policies.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -2910,7 +2896,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Use the language approved and vetted by the Chancellor’s Office as a consistent starting point for the workspace notice. It is easy to adopt and supports campus policy and legal requirements.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-1",
         "label": "Workspace policy",
@@ -2922,7 +2908,7 @@
         "effort": "Low",
         "rationale": "Use the language approved and vetted by the Chancellor’s Office as a consistent starting point for the workspace notice. It is easy to adopt and supports campus policy and legal requirements.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "workspace",
         "callouts": [
           {
@@ -2959,7 +2945,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Enable Task Insights to help campuses understand aggregate usage and identify where training or support may be useful.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-2",
         "label": "Enable task insights",
@@ -2971,21 +2957,15 @@
         "effort": "Not assigned",
         "rationale": "Enable Task Insights to help campuses understand aggregate usage and identify where training or support may be useful.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
-        "reviewNote": "Enabled by default.",
         "page": "workspace",
         "callouts": [
           {
-            "title": "CO leadership review",
-            "text": "Bring this setting to the Chancellor’s Office leadership team for review. No enable/disable recommendation is assigned until that discussion.",
+            "title": "Use aggregate reports to plan campus support",
+            "text": "Use broad task trends to identify training or support needs. Limit access to the people who need workspace analytics.",
             "tone": "warning"
-          },
-          {
-            "title": "Historical recommendation not found",
-            "text": "The recovered October inventory marked this setting as missing a recommendation. Do not interpret the sandbox’s enabled state as CSU guidance.",
-            "tone": "info"
           }
         ],
         "sources": [
@@ -3012,7 +2992,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Leave automatically scheduled OpenAI-created impact surveys disabled by default. Campuses can decide whether to enable them, while workspace owners can launch admin-created surveys separately when the campus is ready.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-3",
         "label": "Enable OpenAI-created impact surveys",
@@ -3024,7 +3004,7 @@
         "effort": "Low",
         "rationale": "Leave automatically scheduled OpenAI-created impact surveys disabled by default. Campuses can decide whether to enable them, while workspace owners can launch admin-created surveys separately when the campus is ready.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -3058,7 +3038,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Do not include user identifiers in impact survey exports by default. Avoid unnecessarily disclosing respondents’ names and email addresses when reviewing or sharing survey results. Each campus may decide whether an identified export is needed for a defined purpose.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-4",
         "label": "Include user identifiers in impact survey exports",
@@ -3070,7 +3050,7 @@
         "effort": "Not assigned",
         "rationale": "Do not include user identifiers in impact survey exports by default. Avoid unnecessarily disclosing respondents’ names and email addresses when reviewing or sharing survey results. Each campus may decide whether an identified export is needed for a defined purpose.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -3099,7 +3079,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Recommend Allow low-risk as the default approval behavior for plugin/app actions. It reduces repeated prompts for low-risk actions while leaving the campus free to choose a more restrictive approval default.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-5",
         "label": "Plugin permissions",
@@ -3111,7 +3091,7 @@
         "effort": "Not assigned",
         "rationale": "Recommend Allow low-risk as the default approval behavior for plugin/app actions. It reduces repeated prompts for low-risk actions while leaving the campus free to choose a more restrictive approval default.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -3153,7 +3133,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Suggested prompts can help members discover useful, well-formed prompts and relevant starting points. Recommend enabling them where the campus is comfortable with the context used to personalize suggestions.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-6",
         "label": "Suggested prompts",
@@ -3165,7 +3145,7 @@
         "effort": "Low",
         "rationale": "Suggested prompts can help members discover useful, well-formed prompts and relevant starting points. Recommend enabling them where the campus is comfortable with the context used to personalize suggestions.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -3197,7 +3177,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Leave automatic group-to-team conversion disabled by default. SCIM groups used to assign access or permissions do not necessarily represent people who should collaborate as a team. Each campus can decide whether its group structure is appropriate for automatic conversion.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-7",
         "label": "Automatically create teams",
@@ -3209,7 +3189,7 @@
         "effort": "Medium",
         "rationale": "Leave automatic group-to-team conversion disabled by default. SCIM groups used to assign access or permissions do not necessarily represent people who should collaborate as a team. Each campus can decide whether its group structure is appropriate for automatic conversion.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -3247,7 +3227,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Require a finite access-token lifetime of 60 or 90 days rather than unlimited validity, with the campus choosing the limit. This reduces the lifetime of credentials that could otherwise remain in use after their purpose changes.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-8",
         "label": "Access token expiration limit",
@@ -3259,15 +3239,14 @@
         "effort": "Low",
         "rationale": "Require a finite access-token lifetime of 60 or 90 days rather than unlimited validity, with the campus choosing the limit. This reduces the lifetime of credentials that could otherwise remain in use after their purpose changes.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
-        "reviewNote": "The current official access-token guide describes Codex tokens for Business and Enterprise. Verify applicability to the setting exposed in this Edu workspace; a browser-session timeout is not established by that guide.",
         "page": "workspace",
         "callouts": [
           {
-            "title": "Token expiration is not a browser sign-in window",
-            "text": "The cited documentation describes the maximum lifetime for new access tokens. It does not establish a 60- or 90-day ChatGPT browser-session reauthentication requirement. Confirm the scope of the control in the campus workspace before describing it as a sign-in policy.",
+            "title": "Verify which credentials expire",
+            "text": "Check which tokens the setting covers in your workspace. Use the identity provider’s session policy to manage browser sign-in duration.",
             "tone": "warning"
           },
           {
@@ -3302,7 +3281,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Leave direct code editing on macOS disabled by default. The capability is useful, but allowing ChatGPT to change open code files creates security and change-management concerns and requires campus preparation and support.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-9",
         "label": "Allow code edits on macOS",
@@ -3314,7 +3293,7 @@
         "effort": "Medium",
         "rationale": "Leave direct code editing on macOS disabled by default. The capability is useful, but allowing ChatGPT to change open code files creates security and change-management concerns and requires campus preparation and support.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "workspace",
         "callouts": [
           {
@@ -3350,7 +3329,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Leave workspace-account linking to Apple Intelligence disabled by default. The integration remains supported, but each campus can decide whether linking its workspace account provides sufficient value for its intended workflows.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-10",
         "label": "Allow members to link Apple Intelligence",
@@ -3362,7 +3341,7 @@
         "effort": "Low",
         "rationale": "Leave workspace-account linking to Apple Intelligence disabled by default. The integration remains supported, but each campus can decide whether linking its workspace account provides sufficient value for its intended workflows.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -3391,7 +3370,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Recommend enabling member profiles as a useful way for people to present themselves and showcase their work. Members can customize their profile and choose which sections to show; each campus can decide whether to offer profiles.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-11",
         "label": "Enable member profiles",
@@ -3403,7 +3382,7 @@
         "effort": "Low",
         "rationale": "Recommend enabling member profiles as a useful way for people to present themselves and showcase their work. Members can customize their profile and choose which sections to show; each campus can decide whether to offer profiles.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -3414,8 +3393,8 @@
             "tone": "info"
           },
           {
-            "title": "Sharing and usage activity are separate decisions",
-            "text": "Enabling profiles does not establish the CSU recommendation for Member profile sharing or Show member usage activity on profiles. Review those settings separately.",
+            "title": "Configure profile visibility and activity",
+            "text": "Set the profile audience and decide separately whether members’ usage activity should appear on profiles.",
             "tone": "info"
           }
         ],
@@ -3440,7 +3419,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Share member profiles within the workspace to support collaboration and discovery of colleagues and their work.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-12",
         "label": "Member profile sharing",
@@ -3452,7 +3431,7 @@
         "effort": "Low",
         "rationale": "Share member profiles within the workspace to support collaboration and discovery of colleagues and their work.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -3484,7 +3463,7 @@
       "decision": "disable",
       "category": "",
       "rationale": "Leave member usage activity off profiles by default. Profiles can support collaboration without displaying individual usage counts, token activity, or streaks.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-13",
         "label": "Show member usage activity on profiles",
@@ -3496,7 +3475,7 @@
         "effort": "Not assigned",
         "rationale": "Leave member usage activity off profiles by default. Profiles can support collaboration without displaying individual usage counts, token activity, or streaks.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -3528,7 +3507,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Allow members to submit thumbs-up or thumbs-down feedback about helpful or problematic responses. Each campus can decide whether to offer this feedback channel.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-14",
         "label": "Allow response feedback",
@@ -3540,7 +3519,7 @@
         "effort": "Low",
         "rationale": "Allow members to submit thumbs-up or thumbs-down feedback about helpful or problematic responses. Each campus can decide whether to offer this feedback channel.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -3572,7 +3551,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Read-only in Admin Console. This row shows the workspace’s current chat retention policy. If it shows Infinite, regular chats do not expire automatically.",
-      "source": "CSU review · No CSU recommendation",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-15",
         "label": "Chat retention policy",
@@ -3588,13 +3567,7 @@
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
-        "callouts": [
-          {
-            "title": "No universal default asserted",
-            "text": "The captured sandbox value is not a CSU recommendation or proof of the default for other campuses.",
-            "tone": "info"
-          }
-        ],
+        "callouts": [],
         "sources": [
           {
             "title": "Chat and file retention in ChatGPT",
@@ -3613,7 +3586,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-0",
         "label": "6.1 Terra",
@@ -3625,7 +3598,7 @@
         "effort": "N/A",
         "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "models",
@@ -3659,7 +3632,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-1",
         "label": "6.1 Sol",
@@ -3671,7 +3644,7 @@
         "effort": "N/A",
         "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "models",
@@ -3705,7 +3678,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Recommend leaving 6 Astra disabled. Each campus can decide whether an exception is appropriate.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-2",
         "label": "6 Astra",
@@ -3717,7 +3690,7 @@
         "effort": "N/A",
         "rationale": "Recommend leaving 6 Astra disabled. Each campus can decide whether an exception is appropriate.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "models",
@@ -3740,7 +3713,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-3",
         "label": "6 Sol",
@@ -3752,7 +3725,7 @@
         "effort": "N/A",
         "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "models",
@@ -3786,7 +3759,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-4",
         "label": "6 Luna",
@@ -3798,7 +3771,7 @@
         "effort": "N/A",
         "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "models",
@@ -3832,7 +3805,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-5",
         "label": "5.6 Sol",
@@ -3844,7 +3817,7 @@
         "effort": "N/A",
         "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [
           {
@@ -3876,7 +3849,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-6",
         "label": "5.6 Terra",
@@ -3888,7 +3861,7 @@
         "effort": "N/A",
         "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "models",
@@ -3922,7 +3895,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-7",
         "label": "5.6 Luna",
@@ -3934,7 +3907,7 @@
         "effort": "N/A",
         "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [
           {
@@ -3966,7 +3939,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Use a limited rollout for trusted security teams rather than enabling Daybreak Blue for the entire workspace.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-8",
         "label": "Daybreak Blue",
@@ -3978,14 +3951,14 @@
         "effort": "N/A",
         "rationale": "Use a limited rollout for trusted security teams rather than enabling Daybreak Blue for the entire workspace.",
         "audience": "Trusted security teams only",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "models",
         "callouts": [
           {
-            "title": "Trusted security teams only",
-            "text": "Use a limited rollout restricted to trusted security teams. High security concern was identified during review; retain that caution as context rather than a model score.",
+            "title": "Limit rollout to designated security teams",
+            "text": "Grant access only to designated security teams working on approved workflows.",
             "tone": "warning"
           }
         ],
@@ -4007,7 +3980,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Default Chat to 6 Luna.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-0",
         "label": "Chat · Default model",
@@ -4019,7 +3992,7 @@
         "effort": "N/A",
         "rationale": "Default Chat to 6 Luna.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -4040,7 +4013,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Start Chat at Medium effort; users can choose a higher effort level when the task warrants it.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-1",
         "label": "Chat · Default effort",
@@ -4052,7 +4025,7 @@
         "effort": "N/A",
         "rationale": "Start Chat at Medium effort; users can choose a higher effort level when the task warrants it.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -4073,7 +4046,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Use the administrator-defined defaults for new chats.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-2",
         "label": "Chat · New chats",
@@ -4085,7 +4058,7 @@
         "effort": "N/A",
         "rationale": "Use the administrator-defined defaults for new chats.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -4106,7 +4079,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Default Work and Codex to 6 Luna.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-3",
         "label": "Work & Codex · Default model",
@@ -4118,7 +4091,7 @@
         "effort": "N/A",
         "rationale": "Default Work and Codex to 6 Luna.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -4139,7 +4112,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Start Work and Codex at Medium effort and increase only when needed.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-4",
         "label": "Work & Codex · Default effort",
@@ -4151,7 +4124,7 @@
         "effort": "N/A",
         "rationale": "Start Work and Codex at Medium effort and increase only when needed.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -4172,7 +4145,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Use Standard speed by default.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-5",
         "label": "Work & Codex · Default speed",
@@ -4184,7 +4157,7 @@
         "effort": "N/A",
         "rationale": "Use Standard speed by default.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -4205,7 +4178,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Use the administrator-defined defaults for new Work and Codex chats.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-6",
         "label": "Work & Codex · New chats",
@@ -4217,7 +4190,7 @@
         "effort": "N/A",
         "rationale": "Use the administrator-defined defaults for new Work and Codex chats.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -4238,7 +4211,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Allow Medium, High, and Extra High effort choices. Train users to select only the reasoning effort their task requires.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-7",
         "label": "Allow medium/high/extra high effort",
@@ -4250,7 +4223,7 @@
         "effort": "N/A",
         "rationale": "Allow Medium, High, and Extra High effort choices. Train users to select only the reasoning effort their task requires.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "models",
@@ -4273,7 +4246,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Leave Pro models disabled.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-8",
         "label": "Allow Pro models",
@@ -4285,7 +4258,7 @@
         "effort": "N/A",
         "rationale": "Leave Pro models disabled.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -4306,7 +4279,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Leave fast modes disabled and use Standard speed.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-9",
         "label": "Allow fast modes",
@@ -4318,7 +4291,7 @@
         "effort": "N/A",
         "rationale": "Leave fast modes disabled and use Standard speed.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -4339,7 +4312,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Allow Codex to suggest the next prompt.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "composer-prediction-in-codex",
         "label": "Composer Prediction in Codex",
@@ -4351,7 +4324,7 @@
         "effort": "Not assigned",
         "rationale": "Allow Codex to suggest the next prompt.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -4384,7 +4357,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Support current information, source discovery, and web-grounded answers.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-web-search",
         "label": "Search the web",
@@ -4396,8 +4369,7 @@
         "effort": "Low",
         "rationale": "Support current information, source discovery, and web-grounded answers.",
         "audience": "",
-        "status": "Reviewed",
-        "scoreNote": "Historical numerical security score; the scoring scale has not been finalized.",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -4428,7 +4400,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Support source-based synthesis and longer-form research workflows.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-deep-research",
         "label": "Run deep research",
@@ -4440,8 +4412,7 @@
         "effort": "Low",
         "rationale": "Support source-based synthesis and longer-form research workflows.",
         "audience": "",
-        "status": "Reviewed",
-        "scoreNote": "Historical numerical security score; the scoring scale has not been finalized.",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -4472,7 +4443,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Organize ongoing work, files, instructions, and shared context.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-project-crud",
         "label": "Create and manage projects",
@@ -4484,8 +4455,7 @@
         "effort": "Low",
         "rationale": "Organize ongoing work, files, instructions, and shared context.",
         "audience": "",
-        "status": "Reviewed",
-        "scoreNote": "Historical numerical security score; the scoring scale has not been finalized.",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -4512,7 +4482,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Support deliberate collaboration across academic and administrative teams.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-project-share",
         "label": "Share projects",
@@ -4524,8 +4494,7 @@
         "effort": "Low",
         "rationale": "Support deliberate collaboration across academic and administrative teams.",
         "audience": "",
-        "status": "Reviewed",
-        "scoreNote": "Historical numerical security score; the scoring scale has not been finalized.",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -4552,7 +4521,7 @@
       "decision": "enable",
       "category": "Recommended",
       "rationale": "Enable broad sharing while reminding owners that forwarded links can expand access within the CSU workspace.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-project-workspace",
         "label": "Share projects via workspace links",
@@ -4564,8 +4533,7 @@
         "effort": "Low",
         "rationale": "Enable broad sharing while reminding owners that forwarded links can expand access within the CSU workspace.",
         "audience": "",
-        "status": "Reviewed",
-        "scoreNote": "Historical numerical security score; the scoring scale has not been finalized.",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -4592,7 +4560,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Allow members to use approved agents for repeatable workflows.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-workspace-agents-enable",
         "label": "Browse and run workspace agents",
@@ -4604,12 +4572,12 @@
         "effort": "Medium",
         "rationale": "Allow members to use approved agents for repeatable workflows.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Scoring still open",
-            "text": "Historical effort: Medium / 3. Security score 2 was proposed, not finalized. Categories for agent permissions still need a decision.",
+            "title": "Review what agents can do",
+            "text": "Review the files, skills, connected apps, and scheduled actions available to agents before granting access.",
             "tone": "info"
           }
         ],
@@ -4637,7 +4605,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Allow teams and instructors to create agents with governed capabilities.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-workspace-agents-build",
         "label": "Build workspace agents",
@@ -4649,7 +4617,7 @@
         "effort": "Low",
         "rationale": "Allow teams and instructors to create agents with governed capabilities.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -4680,7 +4648,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Support teaching, collaboration, and repeatable workflows.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-workspace-agents-share",
         "label": "Share workspace agents",
@@ -4692,7 +4660,7 @@
         "effort": "Low",
         "rationale": "Support teaching, collaboration, and repeatable workflows.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -4719,7 +4687,7 @@
       "decision": "limited",
       "category": "Recommended",
       "rationale": "Limit publication while ownership, review, support, and retirement practices are established.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-workspace-agents-publish",
         "label": "Publish workspace agents",
@@ -4731,7 +4699,7 @@
         "effort": "Medium",
         "rationale": "Limit publication while ownership, review, support, and retirement practices are established.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -4758,7 +4726,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Limit to administrators who can manage connection ownership, credentials, offboarding, and support.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-workspace-agents-personal-connections",
         "label": "Share workspace agents with agent-owned connections",
@@ -4770,12 +4738,12 @@
         "effort": "High",
         "rationale": "Limit to administrators who can manage connection ownership, credentials, offboarding, and support.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
             "title": "Shared credentials and ownership",
-            "text": "Restrict to approved people who can manage connection scope, credentials, ownership, offboarding, and ongoing support. Historical security score: 4; effort: High / 4.",
+            "text": "Assign an owner for each approved connection. Limit its access to the data and actions it needs, and plan how to revoke access or transfer ownership.",
             "tone": "warning"
           }
         ],
@@ -4803,7 +4771,7 @@
       "decision": "limited",
       "category": "",
       "rationale": "Limit publication to designated administrators with ownership and review practices.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-gpt-workspace",
         "label": "Publish GPTs to workspace",
@@ -4815,7 +4783,7 @@
         "effort": "Not assigned",
         "rationale": "Limit publication to designated administrators with ownership and review practices.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -4845,7 +4813,7 @@
       "decision": "disable",
       "category": "",
       "rationale": "Prevent exposure of institutional workflows, prompts, files, or branding.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-gpt-external",
         "label": "Publish GPTs externally",
@@ -4857,7 +4825,7 @@
         "effort": "Not assigned",
         "rationale": "Prevent exposure of institutional workflows, prompts, files, or branding.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -4887,7 +4855,7 @@
       "decision": "disable",
       "category": "",
       "rationale": "Avoid unreviewed data-handling, quality, and provenance risks.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-gpt-all-third-party",
         "label": "Allow all third party GPTs",
@@ -4899,7 +4867,7 @@
         "effort": "Not assigned",
         "rationale": "Avoid unreviewed data-handling, quality, and provenance risks.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -4925,7 +4893,7 @@
       "decision": "enable",
       "category": "",
       "rationale": "Provide a governed path for approved third-party GPTs.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-gpt-approved-third-party",
         "label": "Allow owner-approved GPTs only",
@@ -4937,7 +4905,7 @@
         "effort": "Not assigned",
         "rationale": "Provide a governed path for approved third-party GPTs.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -4963,7 +4931,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Support visual creation for teaching, communications, research, and accessibility.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-create-images",
         "label": "Use image generation models",
@@ -4975,7 +4943,7 @@
         "effort": "Not assigned",
         "rationale": "Support visual creation for teaching, communications, research, and accessibility.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -4991,7 +4959,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Recommend enabling automatic reference to Space files where the campus chooses to offer it.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-library",
         "label": "Reference Space files automatically",
@@ -5003,7 +4971,7 @@
         "effort": "Not assigned",
         "rationale": "Recommend enabling automatic reference to Space files where the campus chooses to offer it.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -5019,7 +4987,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Support meeting and lecture notes with appropriate notice, consent, and records guidance.",
-      "source": "CSU review · Needs review",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-record",
         "label": "Use ChatGPT Record",
@@ -5031,9 +4999,7 @@
         "effort": "Low",
         "rationale": "Support meeting and lecture notes with appropriate notice, consent, and records guidance.",
         "audience": "",
-        "status": "Needs review",
-        "reviewFlag": "Review requested",
-        "reviewNote": "Check whether this permission still appears in the current Admin Console before revising the recommendation.",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -5055,7 +5021,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Support continuity when members understand and control which prior records may be referenced.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-record-knowledge",
         "label": "Reference past notes and transcripts",
@@ -5067,7 +5033,7 @@
         "effort": "Low",
         "rationale": "Support continuity when members understand and control which prior records may be referenced.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -5089,7 +5055,7 @@
       "decision": "enable",
       "category": "",
       "rationale": "Enable code execution for teaching, analysis, and prototyping. Keep Canvas internet access disabled.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-canvas-execution",
         "label": "Run code in Canvas and code blocks",
@@ -5101,7 +5067,7 @@
         "effort": "Not assigned",
         "rationale": "Enable code execution for teaching, analysis, and prototyping. Keep Canvas internet access disabled.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -5121,7 +5087,7 @@
       "decision": "disable",
       "category": "",
       "rationale": "Disable internet access for Canvas and code blocks so code cannot fetch packages, data, or other resources from the internet.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-canvas-network",
         "label": "Allow internet access in Canvas and code blocks",
@@ -5133,7 +5099,7 @@
         "effort": "Not assigned",
         "rationale": "Disable internet access for Canvas and code blocks so code cannot fetch packages, data, or other resources from the internet.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "Updated",
         "attentionNote": "Changed from Enabled to Disabled. Keep Canvas code execution available while blocking internet requests from it.",
         "page": "permissions",
@@ -5155,7 +5121,7 @@
       "decision": "limited",
       "category": "Baseline",
       "rationale": "Enable for faculty and students so students can share chats that show how they interacted with AI for assignments.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-sharing",
         "label": "Share chats and scheduled tasks in the workspace",
@@ -5167,12 +5133,12 @@
         "effort": "Not assigned",
         "rationale": "Enable for faculty and students so students can share chats that show how they interacted with AI for assignments.",
         "audience": "Faculty and students",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Access is restricted by audience",
-            "text": "Enable for faculty and students. Explain appropriate sharing of assignment-related AI interactions. The historical rationale focused on chat sharing; scheduled-task behavior needs final validation.",
+            "title": "Sharing for coursework",
+            "text": "Enable sharing for faculty and students. Explain how students can share assignment-related AI work and which course material they may include.",
             "tone": "info"
           }
         ],
@@ -5193,7 +5159,7 @@
       "decision": "enable",
       "category": "Recommended",
       "rationale": "Support instruction, communications, presentations, and reporting.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-powerpoint",
         "label": "Use ChatGPT for PowerPoint",
@@ -5205,7 +5171,7 @@
         "effort": "Not assigned",
         "rationale": "Support instruction, communications, presentations, and reporting.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -5221,7 +5187,7 @@
       "decision": "enable",
       "category": "Recommended",
       "rationale": "Support analysis, reporting, budgeting, and research-data workflows.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-excel",
         "label": "Use ChatGPT for Excel and Sheets",
@@ -5233,7 +5199,7 @@
         "effort": "Not assigned",
         "rationale": "Support analysis, reporting, budgeting, and research-data workflows.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -5249,7 +5215,7 @@
       "decision": "enable",
       "category": "Recommended",
       "rationale": "Make the Word integration available for campus writing and document workflows.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-word",
         "label": "Use ChatGPT for Word",
@@ -5261,7 +5227,7 @@
         "effort": "Not assigned",
         "rationale": "Make the Word integration available for campus writing and document workflows.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -5279,7 +5245,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Make Work available as a core ChatGPT Edu capability.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-work-parent",
         "label": "Use Work",
@@ -5291,7 +5257,7 @@
         "effort": "Not assigned",
         "rationale": "Make Work available as a core ChatGPT Edu capability.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -5315,7 +5281,7 @@
       "decision": "limited",
       "category": "Recommended",
       "rationale": "Expand access while validating campus requirements.toml and endpoint controls.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-work-local",
         "label": "Locally on the ChatGPT desktop app",
@@ -5327,7 +5293,7 @@
         "effort": "High",
         "rationale": "Expand access while validating campus requirements.toml and endpoint controls.",
         "audience": "Approved rollout group",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -5353,7 +5319,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Provide long-running work without requiring local agent installation.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-work-cloud",
         "label": "In the cloud on ChatGPT web, mobile, and desktop",
@@ -5365,7 +5331,7 @@
         "effort": "Not assigned",
         "rationale": "Provide long-running work without requiring local agent installation.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -5385,7 +5351,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Start with a limited group while the campus evaluates triggers, support requirements, and governance.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-work-scheduled-tasks",
         "label": "Allow event-triggered scheduled tasks",
@@ -5397,7 +5363,7 @@
         "effort": "Medium",
         "rationale": "Start with a limited group while the campus evaluates triggers, support requirements, and governance.",
         "audience": "Approved rollout group",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -5427,7 +5393,7 @@
       "decision": "limited",
       "category": "Recommended",
       "rationale": "Expand access using the policy, validation, and endpoint controls described in the local-endpoint section.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-local",
         "label": "Use Codex locally on the ChatGPT desktop app",
@@ -5439,7 +5405,7 @@
         "effort": "Not assigned",
         "rationale": "Expand access using the policy, validation, and endpoint controls described in the local-endpoint section.",
         "audience": "All students; approved faculty/staff rollout",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -5465,7 +5431,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Keep disabled until campus privacy, retention, support, and user-control requirements are defined.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-computer-history",
         "label": "Enable Computer History",
@@ -5477,12 +5443,12 @@
         "effort": "Not assigned",
         "rationale": "Keep disabled until campus privacy, retention, support, and user-control requirements are defined.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Privacy assessment pending",
-            "text": "Keep disabled while the campus evaluates privacy, retention, and security implications. No concern score has been assigned.",
+            "title": "Review privacy before enabling",
+            "text": "Keep Computer History disabled while the campus reviews what activity can be captured, how it is retained, and what controls members have.",
             "tone": "warning"
           }
         ],
@@ -5503,7 +5469,7 @@
       "decision": "limited",
       "category": "Baseline",
       "rationale": "Limit to approved users who need to initiate or monitor desktop work from another device.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-remote-control",
         "label": "Discover and control devices remotely",
@@ -5515,12 +5481,12 @@
         "effort": "Not assigned",
         "rationale": "Limit to approved users who need to initiate or monitor desktop work from another device.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Review remote access",
-            "text": "Useful for approved workflows, but remote control requires security review. The concern level has not been assigned.",
+            "title": "Limit remote access",
+            "text": "Limit remote control to approved workflows and devices. Verify which devices can pair and how the campus can remove access.",
             "tone": "warning"
           }
         ],
@@ -5541,7 +5507,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Keep disabled unless the campus approves the powerful computer-interaction capability and its security controls.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-windows-computer-use",
         "label": "Use Windows computer-use",
@@ -5553,7 +5519,7 @@
         "effort": "Medium",
         "rationale": "Keep disabled unless the campus approves the powerful computer-interaction capability and its security controls.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "effortNote": "Medium effort reflects testing which apps and signed-in sessions Codex can access under existing Windows controls before enabling it.",
         "page": "permissions",
         "callouts": [],
@@ -5574,7 +5540,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Do not enable device-code sign-in by default. The campus may approve it for a defined workflow.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-device-code",
         "label": "Enable device code sign-in for Codex, Excel, PowerPoint, and Word",
@@ -5586,7 +5552,7 @@
         "effort": "Not assigned",
         "rationale": "Do not enable device-code sign-in by default. The campus may approve it for a defined workflow.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -5606,7 +5572,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Offer cloud Codex as an alternative to desktop Codex, with student access and a controlled faculty/staff rollout.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-cloud",
         "label": "Use Codex in the cloud",
@@ -5618,13 +5584,13 @@
         "effort": "Medium",
         "rationale": "Offer cloud Codex as an alternative to desktop Codex, with student access and a controlled faculty/staff rollout.",
         "audience": "All students; approved faculty/staff rollout",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "effortNote": "Set up the cloud environment, approve repository access and any network access needed to install dependencies, and test with a regular member account. Review Sites publishing permissions separately if the campus plans to use Sites.",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Cloud alternative to desktop",
-            "text": "Highlight the improved cloud experience. It avoids direct local-device access, while repository permissions, credentials, and connected resources still require review.",
+            "title": "Review cloud environment access",
+            "text": "Review which repositories, credentials, and external services approved Codex Cloud environments can reach.",
             "tone": "info"
           },
           {
@@ -5633,8 +5599,8 @@
             "tone": "info"
           },
           {
-            "title": "2. Build from the CSU baseline template",
-            "text": "Open the template above and put its files in an approved campus repository. In ChatGPT, go to Settings → Codex Cloud → Environments → Create environment. Select the repository and run bash ./setup.sh in the setup chat. Keep the command in Install script.",
+            "title": "2. Set up an environment",
+            "text": "Use a campus-approved repository. The CSU baseline template is an optional starting point. Follow the setup guide to create the environment and review its install script.",
             "tone": "info"
           },
           {
@@ -5675,7 +5641,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Leave disabled unless the campus is prepared to handle the additional setup and administrative support.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-manage-workspace-environments",
         "label": "Manage workspace environments",
@@ -5687,10 +5653,10 @@
         "effort": "Not assigned",
         "rationale": "Leave disabled unless the campus is prepared to handle the additional setup and administrative support.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
-        "effortNote": "Additional administrative effort; level not assigned.",
+        "effortNote": "Assign a maintainer to review shared environment settings, test access with a regular member account, and keep the environment current.",
         "page": "permissions",
         "callouts": [
           {
@@ -5730,7 +5696,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Offer security features to approved Codex users where the campus can support setup and administration.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-security",
         "label": "Use Codex Security",
@@ -5742,12 +5708,12 @@
         "effort": "Not assigned",
         "rationale": "Offer security features to approved Codex users where the campus can support setup and administration.",
         "audience": "Approved Codex users",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Confirm the control description",
-            "text": "The description read during review may refer to another Codex control. Verify the label-to-description mapping before publication.",
+            "title": "Scope repository access",
+            "text": "Connect only approved repositories. Decide who can view findings and who will triage them before rollout.",
             "tone": "warning"
           }
         ],
@@ -5768,7 +5734,7 @@
       "decision": "limited",
       "category": "Baseline",
       "rationale": "Limit workspace-level Codex configuration to designated technical administrators.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-admin",
         "label": "Administer Codex",
@@ -5780,7 +5746,7 @@
         "effort": "Not assigned",
         "rationale": "Limit workspace-level Codex configuration to designated technical administrators.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -5800,7 +5766,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Highlight the value of security review while using a limited campus rollout.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-codex-admin-security",
         "label": "Administer Codex Security",
@@ -5812,12 +5778,12 @@
         "effort": "Not assigned",
         "rationale": "Highlight the value of security review while using a limited campus rollout.",
         "audience": "Approved rollout group",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Use and administration are different permissions",
-            "text": "The requested audience is people with Codex access. Verify the administrative scope before granting this broadly; using security features may not require administering them.",
+            "title": "Limit security administration",
+            "text": "Assign administration to designated security maintainers. Test what an administrator and a findings reviewer can each access.",
             "tone": "warning"
           }
         ],
@@ -5838,7 +5804,7 @@
       "decision": "enable",
       "category": "",
       "rationale": "Support research and approved website interaction in the hosted environment.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-work-browser",
         "label": "Use a browser",
@@ -5850,7 +5816,7 @@
         "effort": "Not assigned",
         "rationale": "Support research and approved website interaction in the hosted environment.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -5880,7 +5846,7 @@
       "decision": "enable",
       "category": "",
       "rationale": "Provide outbound access for packages, APIs, and approved external resources.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-work-network",
         "label": "Allow network access",
@@ -5892,7 +5858,7 @@
         "effort": "Not assigned",
         "rationale": "Provide outbound access for packages, APIs, and approved external resources.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -5918,7 +5884,7 @@
       "decision": "limited",
       "category": "",
       "rationale": "Use a limited rollout for agents interacting with desktops and apps on a cloud computer.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-cloud-computer",
         "label": "Allow computer use",
@@ -5930,7 +5896,7 @@
         "effort": "Not assigned",
         "rationale": "Use a limited rollout for agents interacting with desktops and apps on a cloud computer.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -5958,7 +5924,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Keep dots disabled for general use; permit an approved testing group while the campus evaluates access, security controls, and support.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-orbit",
         "label": "Use dots",
@@ -5970,7 +5936,7 @@
         "effort": "High",
         "rationale": "Keep dots disabled for general use; permit an approved testing group while the campus evaluates access, security controls, and support.",
         "audience": "Approved testing group only",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -5998,7 +5964,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Limit messaging integrations to the same approved group testing dots.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-orbitSlackTeams",
         "label": "Add dots to Slack and Microsoft Teams",
@@ -6010,7 +5976,7 @@
         "effort": "Medium",
         "rationale": "Limit messaging integrations to the same approved group testing dots.",
         "audience": "Approved dots testing group",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -6032,7 +5998,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Use custom rules to constrain the access and actions available to dots.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-orbitRules",
         "label": "Use custom rules for dots",
@@ -6044,7 +6010,7 @@
         "effort": "High",
         "rationale": "Use custom rules to constrain the access and actions available to dots.",
         "audience": "Approved dots testing group",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -6072,7 +6038,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Allow approved integrations under governed productivity and information-access practices.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-plugins",
         "label": "Use plugins",
@@ -6084,7 +6050,7 @@
         "effort": "Not assigned",
         "rationale": "Allow approved integrations under governed productivity and information-access practices.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -6110,7 +6076,7 @@
       "decision": "enable",
       "category": "",
       "rationale": "Allow members to upload useful plugins, with guidance for reviewing externally sourced components.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-upload-plugins",
         "label": "Upload plugins",
@@ -6122,14 +6088,14 @@
         "effort": "Not assigned",
         "rationale": "Allow members to upload useful plugins, with guidance for reviewing externally sourced components.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Review before upload",
-            "text": "Security concern and some implementation effort were noted; levels have not been assigned.",
+            "title": "Review plugins before upload",
+            "text": "Verify the package source, review the included files and instructions, and test the plugin with approved data before sharing it.",
             "tone": "warning"
           }
         ],
@@ -6150,7 +6116,7 @@
       "decision": "limited",
       "category": "",
       "rationale": "Use a more restricted group because custom MCP servers introduce external connections.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-upload-plugins-with-custom-mcp-servers",
         "label": "Upload plugins with custom MCP servers",
@@ -6162,7 +6128,7 @@
         "effort": "Not assigned",
         "rationale": "Use a more restricted group because custom MCP servers introduce external connections.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -6184,7 +6150,7 @@
       "decision": "enable",
       "category": "",
       "rationale": "Enable sharing of plugins to support campus collaboration.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-share-plugins",
         "label": "Share plugins",
@@ -6196,7 +6162,7 @@
         "effort": "Not assigned",
         "rationale": "Enable sharing of plugins to support campus collaboration.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -6218,7 +6184,7 @@
       "decision": "limited",
       "category": "",
       "rationale": "Allow designated campus publishers to make reviewed plugins available to the workspace.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-publish-plugins",
         "label": "Publish plugins to workspace",
@@ -6230,7 +6196,7 @@
         "effort": "High",
         "rationale": "Allow designated campus publishers to make reviewed plugins available to the workspace.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "effortNote": "High effort reflects the review before workspace-wide publication: confirm who can use the plugin, check what its connected apps can read or change, and assign someone to maintain it.",
@@ -6253,7 +6219,7 @@
       "decision": "limited",
       "category": "",
       "rationale": "Allow designated campus builders to create plugins with MCP connections.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-mcp",
         "label": "Create plugins with MCPs",
@@ -6265,7 +6231,7 @@
         "effort": "Not assigned",
         "rationale": "Allow designated campus builders to create plugins with MCP connections.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -6285,7 +6251,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Allow members to use approved reusable workflows.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-skills",
         "label": "Use skills",
@@ -6297,7 +6263,7 @@
         "effort": "Low",
         "rationale": "Allow members to use approved reusable workflows.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -6317,7 +6283,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Allow uploads with published guidance for files, code, ownership, and review practices.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-skills-upload",
         "label": "Upload skills",
@@ -6329,7 +6295,7 @@
         "effort": "Not assigned",
         "rationale": "Allow uploads with published guidance for files, code, ownership, and review practices.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -6360,7 +6326,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Support peer and team collaboration without making every skill an official resource.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-skills-share",
         "label": "Share skills",
@@ -6372,7 +6338,7 @@
         "effort": "Not assigned",
         "rationale": "Support peer and team collaboration without making every skill an official resource.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -6403,7 +6369,7 @@
       "decision": "limited",
       "category": "Baseline",
       "rationale": "Require ownership, quality, review, and support expectations.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-skills-share-workspace",
         "label": "Publish skills to workspace",
@@ -6415,7 +6381,7 @@
         "effort": "Not assigned",
         "rationale": "Require ownership, quality, review, and support expectations.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -6446,7 +6412,7 @@
       "decision": "limited",
       "category": "Baseline",
       "rationale": "Allow designated administrators to install approved workspace skills for other members.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-skills-access-share",
         "label": "Install skills for others",
@@ -6458,7 +6424,7 @@
         "effort": "Not assigned",
         "rationale": "Allow designated administrators to install approved workspace skills for other members.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -6489,7 +6455,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Support internal apps, instructional resources, prototypes, and reviewable hosted outputs; campuses remain responsible for workspace website content.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-sites",
         "label": "Use Sites",
@@ -6501,7 +6467,7 @@
         "effort": "Not assigned",
         "rationale": "Support internal apps, instructional resources, prototypes, and reviewable hosted outputs; campuses remain responsible for workspace website content.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -6532,7 +6498,7 @@
       "decision": "limited",
       "category": "Baseline",
       "rationale": "Require ownership, accessibility, privacy, records, security, branding, and content review.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-publish-sites",
         "label": "Publish sites to the public internet",
@@ -6544,7 +6510,7 @@
         "effort": "Not assigned",
         "rationale": "Require ownership, accessibility, privacy, records, security, branding, and content review.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -6575,7 +6541,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Recommend allowing external visitors where the campus chooses to offer this capability.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-sites-external-visitors",
         "label": "Invite external visitors to sites",
@@ -6587,7 +6553,7 @@
         "effort": "Not assigned",
         "rationale": "Recommend allowing external visitors where the campus chooses to offer this capability.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -6620,7 +6586,7 @@
       "decision": "limited",
       "category": "",
       "rationale": "A valuable capability for approved users; restrict access and review the private resources made reachable.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-sitesAttachTunnels",
         "label": "Attach private tunnels to Sites",
@@ -6632,14 +6598,14 @@
         "effort": "Not assigned",
         "rationale": "A valuable capability for approved users; restrict access and review the private resources made reachable.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
         "callouts": [
           {
-            "title": "Worth calling out",
-            "text": "Document approved use cases, ownership, and the scope of private access before a campus rollout.",
+            "title": "Scope private network access",
+            "text": "Document approved uses and owners. Limit the tunnel to the services the Site needs and verify what visitors can see or do through it.",
             "tone": "info"
           }
         ],
@@ -6671,7 +6637,7 @@
       "decision": "enable",
       "category": "Recommended",
       "rationale": "Support team collaboration and sharing with guidance similar to other campus document-sharing tools.",
-      "source": "CSU review · Proposed scores",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-teamCreate",
         "label": "Create teams",
@@ -6683,21 +6649,15 @@
         "effort": "Low",
         "rationale": "Support team collaboration and sharing with guidance similar to other campus document-sharing tools.",
         "audience": "",
-        "status": "Proposed scores",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
-        "reviewNote": "Enabled and Recommended were approved. Low concern / Low effort were proposed in discussion but not explicitly confirmed.",
         "page": "permissions",
         "callouts": [
           {
             "title": "Review the sharing audience",
             "text": "Team membership is separate from SCIM groups. Members can invite coworkers; same-workspace join links do not require owner approval. New members inherit access to content shared with the team.",
             "tone": "info"
-          },
-          {
-            "title": "Existing task results remain visible",
-            "text": "Removing task-creation permission does not remove access to results of tasks already in a team. Members can see earlier runs and generated files.",
-            "tone": "warning"
           }
         ],
         "sources": [
@@ -6728,7 +6688,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Limit creation and editing to designated team members. Approve only the app connections and permissions each task needs.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-teamAutomations",
         "label": "Create and update team tasks",
@@ -6740,10 +6700,9 @@
         "effort": "High",
         "rationale": "Limit creation and editing to designated team members. Approve only the app connections and permissions each task needs.",
         "audience": "Designated team members",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
-        "reviewNote": "Limited Access for designated team members. High security concern and High implementation effort.",
         "effortNote": "ChatGPT creates the team’s service account automatically. For tasks that use campus apps, the campus needs to authorize a dedicated or existing approved account for each required connection, limit what it can read or change, and test those permissions before rollout.",
         "page": "permissions",
         "callouts": [
@@ -6753,8 +6712,8 @@
             "tone": "warning"
           },
           {
-            "title": "Higher concern for powerful connections",
-            "text": "Security concern and effort can be High when tasks use sensitive data, write access, or complex integrations. Begin with narrowly scoped, read-only reporting.",
+            "title": "Start with narrowly scoped connections",
+            "text": "Start with read-only reporting where practical. Review each connection before allowing tasks to handle sensitive data or make changes.",
             "tone": "info"
           },
           {
@@ -6795,7 +6754,7 @@
       "decision": "enable",
       "category": "",
       "rationale": "Support conversational interaction and accessibility across common campus use cases.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-voice",
         "label": "Use Voice",
@@ -6807,7 +6766,7 @@
         "effort": "Not assigned",
         "rationale": "Support conversational interaction and accessibility across common campus use cases.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -6834,7 +6793,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Recommend leaving the password manager disabled; a campus can decide whether to permit it.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-matrix-password-manager",
         "label": "Use password manager",
@@ -6846,7 +6805,7 @@
         "effort": "Not assigned",
         "rationale": "Recommend leaving the password manager disabled; a campus can decide whether to permit it.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -6875,7 +6834,7 @@
       "decision": "enable",
       "category": "Recommended",
       "rationale": "Support continuity in approved shared and collaborative workflows.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-memory",
         "label": "Use shared memory",
@@ -6887,7 +6846,7 @@
         "effort": "Not assigned",
         "rationale": "Support continuity in approved shared and collaborative workflows.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -6914,7 +6873,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Enable continuity across conversations and approved workflows.",
-      "source": "CSU review · Retained",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-improved-memory",
         "label": "Use improved memory",
@@ -6926,7 +6885,7 @@
         "effort": "Not assigned",
         "rationale": "Enable continuity across conversations and approved workflows.",
         "audience": "",
-        "status": "Retained",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -6953,7 +6912,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Limit programmatic credentials to approved technical users with a defined integration or automation need.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-access-tokens",
         "label": "Create personal access tokens",
@@ -6965,7 +6924,7 @@
         "effort": "Not assigned",
         "rationale": "Limit programmatic credentials to approved technical users with a defined integration or automation need.",
         "audience": "Approved users with a defined need",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -6998,7 +6957,7 @@
       "decision": "enable",
       "category": "Recommended",
       "rationale": "Support collaboration and discovery of people and groups within the CSU workspace.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-member-visibility",
         "label": "View workspace members and groups",
@@ -7010,7 +6969,7 @@
         "effort": "Not assigned",
         "rationale": "Support collaboration and discovery of people and groups within the CSU workspace.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [],
         "sources": [
@@ -7037,7 +6996,7 @@
       "decision": "limited",
       "category": "Baseline",
       "rationale": "Every student should be able to export their own data. This recommendation does not grant faculty or staff export access.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-data-export",
         "label": "Allow members to export their own data",
@@ -7049,7 +7008,7 @@
         "effort": "Not assigned",
         "rationale": "Every student should be able to export their own data. This recommendation does not grant faculty or staff export access.",
         "audience": "Students only",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "permissions",
         "callouts": [
           {
@@ -7086,7 +7045,7 @@
       "decision": "enable",
       "category": "Recommended",
       "rationale": "Enable collaboration through shared Spaces, files, pages, and folders.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-library-sharing",
         "label": "Share Space files, pages, folders, and spaces",
@@ -7098,7 +7057,7 @@
         "effort": "Not assigned",
         "rationale": "Enable collaboration through shared Spaces, files, pages, and folders.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -7127,7 +7086,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Enable workspace-wide Space links to support convenient sharing across the workspace. Each campus decides whether this sharing audience fits its information-sharing policies.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "workspace-permission-library-workspace-link-sharing",
         "label": "Allow workspace-wide Space links",
@@ -7139,7 +7098,7 @@
         "effort": "Low",
         "rationale": "Enable workspace-wide Space links to support convenient sharing across the workspace. Each campus decides whether this sharing audience fits its information-sharing policies.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "permissions",
@@ -7174,7 +7133,7 @@
       "decision": "enable",
       "category": "Baseline",
       "rationale": "Use the language approved and vetted by the Chancellor’s Office as a consistent starting point for the workspace notice. It is easy to adopt and supports campus policy and legal requirements.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-1",
         "label": "Workspace policy",
@@ -7186,7 +7145,7 @@
         "effort": "Low",
         "rationale": "Use the language approved and vetted by the Chancellor’s Office as a consistent starting point for the workspace notice. It is easy to adopt and supports campus policy and legal requirements.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "workspace",
         "callouts": [
           {
@@ -7223,7 +7182,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Enable Task Insights to help campuses understand aggregate usage and identify where training or support may be useful.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-2",
         "label": "Enable task insights",
@@ -7235,21 +7194,15 @@
         "effort": "Not assigned",
         "rationale": "Enable Task Insights to help campuses understand aggregate usage and identify where training or support may be useful.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
-        "reviewNote": "Enabled by default.",
         "page": "workspace",
         "callouts": [
           {
-            "title": "CO leadership review",
-            "text": "Bring this setting to the Chancellor’s Office leadership team for review. No enable/disable recommendation is assigned until that discussion.",
+            "title": "Use aggregate reports to plan campus support",
+            "text": "Use broad task trends to identify training or support needs. Limit access to the people who need workspace analytics.",
             "tone": "warning"
-          },
-          {
-            "title": "Historical recommendation not found",
-            "text": "The recovered October inventory marked this setting as missing a recommendation. Do not interpret the sandbox’s enabled state as CSU guidance.",
-            "tone": "info"
           }
         ],
         "sources": [
@@ -7276,7 +7229,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Leave automatically scheduled OpenAI-created impact surveys disabled by default. Campuses can decide whether to enable them, while workspace owners can launch admin-created surveys separately when the campus is ready.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-3",
         "label": "Enable OpenAI-created impact surveys",
@@ -7288,7 +7241,7 @@
         "effort": "Low",
         "rationale": "Leave automatically scheduled OpenAI-created impact surveys disabled by default. Campuses can decide whether to enable them, while workspace owners can launch admin-created surveys separately when the campus is ready.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -7322,7 +7275,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Do not include user identifiers in impact survey exports by default. Avoid unnecessarily disclosing respondents’ names and email addresses when reviewing or sharing survey results. Each campus may decide whether an identified export is needed for a defined purpose.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-4",
         "label": "Include user identifiers in impact survey exports",
@@ -7334,7 +7287,7 @@
         "effort": "Not assigned",
         "rationale": "Do not include user identifiers in impact survey exports by default. Avoid unnecessarily disclosing respondents’ names and email addresses when reviewing or sharing survey results. Each campus may decide whether an identified export is needed for a defined purpose.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -7363,7 +7316,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Recommend Allow low-risk as the default approval behavior for plugin/app actions. It reduces repeated prompts for low-risk actions while leaving the campus free to choose a more restrictive approval default.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-5",
         "label": "Plugin permissions",
@@ -7375,7 +7328,7 @@
         "effort": "Not assigned",
         "rationale": "Recommend Allow low-risk as the default approval behavior for plugin/app actions. It reduces repeated prompts for low-risk actions while leaving the campus free to choose a more restrictive approval default.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -7417,7 +7370,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Suggested prompts can help members discover useful, well-formed prompts and relevant starting points. Recommend enabling them where the campus is comfortable with the context used to personalize suggestions.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-6",
         "label": "Suggested prompts",
@@ -7429,7 +7382,7 @@
         "effort": "Low",
         "rationale": "Suggested prompts can help members discover useful, well-formed prompts and relevant starting points. Recommend enabling them where the campus is comfortable with the context used to personalize suggestions.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -7461,7 +7414,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Leave automatic group-to-team conversion disabled by default. SCIM groups used to assign access or permissions do not necessarily represent people who should collaborate as a team. Each campus can decide whether its group structure is appropriate for automatic conversion.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-7",
         "label": "Automatically create teams",
@@ -7473,7 +7426,7 @@
         "effort": "Medium",
         "rationale": "Leave automatic group-to-team conversion disabled by default. SCIM groups used to assign access or permissions do not necessarily represent people who should collaborate as a team. Each campus can decide whether its group structure is appropriate for automatic conversion.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -7511,7 +7464,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Require a finite access-token lifetime of 60 or 90 days rather than unlimited validity, with the campus choosing the limit. This reduces the lifetime of credentials that could otherwise remain in use after their purpose changes.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-8",
         "label": "Access token expiration limit",
@@ -7523,15 +7476,14 @@
         "effort": "Low",
         "rationale": "Require a finite access-token lifetime of 60 or 90 days rather than unlimited validity, with the campus choosing the limit. This reduces the lifetime of credentials that could otherwise remain in use after their purpose changes.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
-        "reviewNote": "The current official access-token guide describes Codex tokens for Business and Enterprise. Verify applicability to the setting exposed in this Edu workspace; a browser-session timeout is not established by that guide.",
         "page": "workspace",
         "callouts": [
           {
-            "title": "Token expiration is not a browser sign-in window",
-            "text": "The cited documentation describes the maximum lifetime for new access tokens. It does not establish a 60- or 90-day ChatGPT browser-session reauthentication requirement. Confirm the scope of the control in the campus workspace before describing it as a sign-in policy.",
+            "title": "Verify which credentials expire",
+            "text": "Check which tokens the setting covers in your workspace. Use the identity provider’s session policy to manage browser sign-in duration.",
             "tone": "warning"
           },
           {
@@ -7566,7 +7518,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Leave direct code editing on macOS disabled by default. The capability is useful, but allowing ChatGPT to change open code files creates security and change-management concerns and requires campus preparation and support.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-9",
         "label": "Allow code edits on macOS",
@@ -7578,7 +7530,7 @@
         "effort": "Medium",
         "rationale": "Leave direct code editing on macOS disabled by default. The capability is useful, but allowing ChatGPT to change open code files creates security and change-management concerns and requires campus preparation and support.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "workspace",
         "callouts": [
           {
@@ -7614,7 +7566,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Leave workspace-account linking to Apple Intelligence disabled by default. The integration remains supported, but each campus can decide whether linking its workspace account provides sufficient value for its intended workflows.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-10",
         "label": "Allow members to link Apple Intelligence",
@@ -7626,7 +7578,7 @@
         "effort": "Low",
         "rationale": "Leave workspace-account linking to Apple Intelligence disabled by default. The integration remains supported, but each campus can decide whether linking its workspace account provides sufficient value for its intended workflows.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -7655,7 +7607,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Recommend enabling member profiles as a useful way for people to present themselves and showcase their work. Members can customize their profile and choose which sections to show; each campus can decide whether to offer profiles.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-11",
         "label": "Enable member profiles",
@@ -7667,7 +7619,7 @@
         "effort": "Low",
         "rationale": "Recommend enabling member profiles as a useful way for people to present themselves and showcase their work. Members can customize their profile and choose which sections to show; each campus can decide whether to offer profiles.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -7678,8 +7630,8 @@
             "tone": "info"
           },
           {
-            "title": "Sharing and usage activity are separate decisions",
-            "text": "Enabling profiles does not establish the CSU recommendation for Member profile sharing or Show member usage activity on profiles. Review those settings separately.",
+            "title": "Configure profile visibility and activity",
+            "text": "Set the profile audience and decide separately whether members’ usage activity should appear on profiles.",
             "tone": "info"
           }
         ],
@@ -7704,7 +7656,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Share member profiles within the workspace to support collaboration and discovery of colleagues and their work.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-12",
         "label": "Member profile sharing",
@@ -7716,7 +7668,7 @@
         "effort": "Low",
         "rationale": "Share member profiles within the workspace to support collaboration and discovery of colleagues and their work.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -7748,7 +7700,7 @@
       "decision": "disable",
       "category": "",
       "rationale": "Leave member usage activity off profiles by default. Profiles can support collaboration without displaying individual usage counts, token activity, or streaks.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-13",
         "label": "Show member usage activity on profiles",
@@ -7760,7 +7712,7 @@
         "effort": "Not assigned",
         "rationale": "Leave member usage activity off profiles by default. Profiles can support collaboration without displaying individual usage counts, token activity, or streaks.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -7792,7 +7744,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Allow members to submit thumbs-up or thumbs-down feedback about helpful or problematic responses. Each campus can decide whether to offer this feedback channel.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-14",
         "label": "Allow response feedback",
@@ -7804,7 +7756,7 @@
         "effort": "Low",
         "rationale": "Allow members to submit thumbs-up or thumbs-down feedback about helpful or problematic responses. Each campus can decide whether to offer this feedback channel.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
@@ -7836,7 +7788,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Read-only in Admin Console. This row shows the workspace’s current chat retention policy. If it shows Infinite, regular chats do not expire automatically.",
-      "source": "CSU review · No CSU recommendation",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "general-15",
         "label": "Chat retention policy",
@@ -7852,13 +7804,7 @@
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "workspace",
-        "callouts": [
-          {
-            "title": "No universal default asserted",
-            "text": "The captured sandbox value is not a CSU recommendation or proof of the default for other campuses.",
-            "tone": "info"
-          }
-        ],
+        "callouts": [],
         "sources": [
           {
             "title": "Chat and file retention in ChatGPT",
@@ -7877,7 +7823,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-0",
         "label": "6.1 Terra",
@@ -7889,7 +7835,7 @@
         "effort": "N/A",
         "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "models",
@@ -7923,7 +7869,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-1",
         "label": "6.1 Sol",
@@ -7935,7 +7881,7 @@
         "effort": "N/A",
         "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "models",
@@ -7969,7 +7915,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Recommend leaving 6 Astra disabled. Each campus can decide whether an exception is appropriate.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-2",
         "label": "6 Astra",
@@ -7981,7 +7927,7 @@
         "effort": "N/A",
         "rationale": "Recommend leaving 6 Astra disabled. Each campus can decide whether an exception is appropriate.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "models",
@@ -8004,7 +7950,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-3",
         "label": "6 Sol",
@@ -8016,7 +7962,7 @@
         "effort": "N/A",
         "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "models",
@@ -8050,7 +7996,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-4",
         "label": "6 Luna",
@@ -8062,7 +8008,7 @@
         "effort": "N/A",
         "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "models",
@@ -8096,7 +8042,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-5",
         "label": "5.6 Sol",
@@ -8108,7 +8054,7 @@
         "effort": "N/A",
         "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [
           {
@@ -8140,7 +8086,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-6",
         "label": "5.6 Terra",
@@ -8152,7 +8098,7 @@
         "effort": "N/A",
         "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "models",
@@ -8186,7 +8132,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-7",
         "label": "5.6 Luna",
@@ -8198,7 +8144,7 @@
         "effort": "N/A",
         "rationale": "Make this model available to members. Focus on training users to choose the model and reasoning effort appropriate to the task.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [
           {
@@ -8230,7 +8176,7 @@
       "decision": "limited",
       "category": "Campus Decision",
       "rationale": "Use a limited rollout for trusted security teams rather than enabling Daybreak Blue for the entire workspace.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-8",
         "label": "Daybreak Blue",
@@ -8242,14 +8188,14 @@
         "effort": "N/A",
         "rationale": "Use a limited rollout for trusted security teams rather than enabling Daybreak Blue for the entire workspace.",
         "audience": "Trusted security teams only",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "models",
         "callouts": [
           {
-            "title": "Trusted security teams only",
-            "text": "Use a limited rollout restricted to trusted security teams. High security concern was identified during review; retain that caution as context rather than a model score.",
+            "title": "Limit rollout to designated security teams",
+            "text": "Grant access only to designated security teams working on approved workflows.",
             "tone": "warning"
           }
         ],
@@ -8271,7 +8217,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Default Chat to 6 Luna.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-0",
         "label": "Chat · Default model",
@@ -8283,7 +8229,7 @@
         "effort": "N/A",
         "rationale": "Default Chat to 6 Luna.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -8304,7 +8250,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Start Chat at Medium effort; users can choose a higher effort level when the task warrants it.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-1",
         "label": "Chat · Default effort",
@@ -8316,7 +8262,7 @@
         "effort": "N/A",
         "rationale": "Start Chat at Medium effort; users can choose a higher effort level when the task warrants it.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -8337,7 +8283,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Use the administrator-defined defaults for new chats.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-2",
         "label": "Chat · New chats",
@@ -8349,7 +8295,7 @@
         "effort": "N/A",
         "rationale": "Use the administrator-defined defaults for new chats.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -8370,7 +8316,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Default Work and Codex to 6 Luna.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-3",
         "label": "Work & Codex · Default model",
@@ -8382,7 +8328,7 @@
         "effort": "N/A",
         "rationale": "Default Work and Codex to 6 Luna.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -8403,7 +8349,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Start Work and Codex at Medium effort and increase only when needed.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-4",
         "label": "Work & Codex · Default effort",
@@ -8415,7 +8361,7 @@
         "effort": "N/A",
         "rationale": "Start Work and Codex at Medium effort and increase only when needed.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -8436,7 +8382,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Use Standard speed by default.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-5",
         "label": "Work & Codex · Default speed",
@@ -8448,7 +8394,7 @@
         "effort": "N/A",
         "rationale": "Use Standard speed by default.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -8469,7 +8415,7 @@
       "decision": "",
       "category": "Campus Decision",
       "rationale": "Use the administrator-defined defaults for new Work and Codex chats.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-6",
         "label": "Work & Codex · New chats",
@@ -8481,7 +8427,7 @@
         "effort": "N/A",
         "rationale": "Use the administrator-defined defaults for new Work and Codex chats.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -8502,7 +8448,7 @@
       "decision": "enable",
       "category": "Campus Decision",
       "rationale": "Allow Medium, High, and Extra High effort choices. Train users to select only the reasoning effort their task requires.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-7",
         "label": "Allow medium/high/extra high effort",
@@ -8514,7 +8460,7 @@
         "effort": "N/A",
         "rationale": "Allow Medium, High, and Extra High effort choices. Train users to select only the reasoning effort their task requires.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "attention": "New",
         "attentionNote": "New to the CSU guide since the September 2026 edition.",
         "page": "models",
@@ -8537,7 +8483,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Leave Pro models disabled.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-8",
         "label": "Allow Pro models",
@@ -8549,7 +8495,7 @@
         "effort": "N/A",
         "rationale": "Leave Pro models disabled.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
@@ -8570,7 +8516,7 @@
       "decision": "disable",
       "category": "Campus Decision",
       "rationale": "Leave fast modes disabled and use Standard speed.",
-      "source": "CSU review · Reviewed",
+      "source": "CSU Workspace Guide",
       "guidance": {
         "id": "model-default-9",
         "label": "Allow fast modes",
@@ -8582,7 +8528,7 @@
         "effort": "N/A",
         "rationale": "Leave fast modes disabled and use Standard speed.",
         "audience": "",
-        "status": "Reviewed",
+        "status": "Published guidance",
         "page": "models",
         "callouts": [],
         "sources": [
