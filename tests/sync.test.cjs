@@ -73,22 +73,37 @@ test('messages accept the extension Admin Console context only',async () => {
   assert.equal(result.baseline.version,published.version);
 });
 test('rich guidance survives validation; unsafe links and malformed content are rejected',()=>{
- const s=setup(),clean=s.api.validate(published);
+ const s=setup();
  const key='workspace-permission-library-workspace-link-sharing';
- assert.equal(clean.recommendations[key].guidance.security,'Medium');
- assert.equal(clean.recommendations[key].guidance.effort,'Low');
+ const fixture=structuredClone(published);
+ fixture.recommendations[key].guidance.security='High';
+ fixture.recommendations[key].guidance.effort='Medium';
+ const clean=s.api.validate(fixture);
+ assert.equal(clean.recommendations[key].guidance.security,'High');
+ assert.equal(clean.recommendations[key].guidance.effort,'Medium');
  const malicious=structuredClone(published);malicious.recommendations[key].guidance.sources=[{title:'Bad',url:'javascript:alert(1)'}];
  assert.throws(()=>s.api.validate(malicious));
  const malformed=structuredClone(published);malformed.recommendations[key].guidance.callouts='bad';
  assert.throws(()=>s.api.validate(malformed));
 });
-test('student audiences, pending Task insights and model score visibility are exported',()=>{
- const r=published.recommendations;
- assert.match(r['workspace-permission-data-export'].guidance.audience,/student/i);
- assert.equal(r['general-2'].decision,'');
- assert.equal(r['general-2'].guidance.reviewFlag,'CO leadership review');
- assert.equal(r['model-8'].guidance.showScores,false);
- assert.equal(r['general-15'].guidance.access,'Campus policy');
- assert.equal(r['workspace-permission-orbitLocalComputer'].decision,'disable');
- assert.equal(r['workspace-permission-matrix-work-thread-sync'].decision,'limited');
+test('published decisions match their guidance and internal review fields stay private', () => {
+ const decisions = new Map([
+  ['Enabled', 'enable'],
+  ['Disabled', 'disable'],
+  ['Limited Access', 'limited'],
+ ]);
+ const records = published.recommendations;
+ for (const [key, record] of Object.entries(records)) {
+  const guidance = record.guidance;
+  assert.ok(guidance, key + ' is missing guidance');
+  assert.ok(Object.hasOwn(records, guidance.id), key + ' points to a missing setting');
+  assert.deepEqual(record, records[guidance.id], key + ' differs from the primary record');
+  assert.equal(record.decision, decisions.get(guidance.access) ?? '', key);
+  assert.equal(record.category, guidance.category === 'Pending' ? '' : guidance.category, key);
+  assert.notEqual(guidance.status, 'Deprecated', key);
+  for (const field of ['reviewFlag', 'reviewNote', 'scoreNote']) {
+   assert.equal(Object.hasOwn(guidance, field), false, key + ' exports ' + field);
+  }
+  if (guidance.page === 'models') assert.equal(guidance.showScores, false, key);
+ }
 });
